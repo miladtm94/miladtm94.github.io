@@ -209,6 +209,12 @@ Alongside technical work, I have taught engineering and computing subjects, supe
 ## News
 
 <div class="about__news">
+<p class="about__news-item"><span class="about__news-date">Dec 2026</span><br>
+📚 Our work on spoofing detection in cooperative multistatic ISAC submitted to <strong>IEEE TVT</strong>.</p>
+
+<p class="about__news-item"><span class="about__news-date">Nov 2026</span><br>
+📚 Our work on physical-layer anonymity for noncoherent multiuser SIMO uplinks submitted to <strong>IEEE TWC</strong>.</p>
+
 <p class="about__news-item"><span class="about__news-date">Nov 2026</span><br>
 🎉 Our paper on physical-layer anonymous communications accepted to <strong>IEEE TCOM</strong>.</p>
 
@@ -227,14 +233,14 @@ Alongside technical work, I have taught engineering and computing subjects, supe
 <p class="about__news-item"><span class="about__news-date">Sep 2025</span><br>
 📚 Our paper published in <strong>IEEE JSAC</strong></p>
 
-<p class="about__news-item"><span class="about__news-date">2024</span><br>
-🇦🇺 Received  <strong>Australian Global Talent</strong>.</p>
+<p class="about__news-item"><span class="about__news-date">Sep 2024</span><br>
+&#127942; Received <strong>Best Paper Award</strong> by IEEE ComSoc SPCC Technical Committee.</p>
 
 <p class="about__news-item"><span class="about__news-date">Jun 2024</span><br>
 &#127942; Received  <strong>Best Paper Award</strong> at IEEE ICC 2024.</p>
 
-<p class="about__news-item"><span class="about__news-date">Sep 2024</span><br>
-&#127942; Received <strong>Best Paper Award</strong> by IEEE ComSoc SPCC Technical Committee.</p>
+<p class="about__news-item"><span class="about__news-date">2024</span><br>
+🇦🇺 Received  <strong>Australian Global Talent</strong>.</p>
 
 
 </div>
